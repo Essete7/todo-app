@@ -2,7 +2,7 @@
 
 A small Flutter app for keeping track of things to do. It has two screens, a light and dark theme, and a few animations.
 
-▶️ **Watch the demo (1 min):** PASTE-LOOM-LINK-HERE
+▶️ **Watch the demo (1 min):https://www.loom.com/share/b1c923002ccf446990e43d805b31fce9
 
 ---
 
